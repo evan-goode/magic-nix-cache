@@ -306,7 +306,7 @@ impl Api {
                 .map_err(Error::init_error)?,
         );
 
-        let service_url = credentials.results_url.clone() + "twirp/";
+        let service_url = credentials.results_url.clone() + "/twirp/";
 
         let twirp_client = TwirpClient::new(
             reqwest::Url::parse(&service_url).map_err(Error::init_error)?,
